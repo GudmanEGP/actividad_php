@@ -1,0 +1,75 @@
+/* Estilos generales y paleta base para el Horóscopo (Azul noche y dorado) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0b132b; /* Azul noche profundo */
+    color: #e0e0e0; /* Texto gris claro para que no lastime la vista */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.contenedor-formulario {
+    background-color: #1c2541; /* Azul un poco más claro para hacer contraste */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); /* Sombra para dar efecto 3D */
+    width: 100%;
+    max-width: 500px;
+    border-top: 4px solid #f5cb5c; /* Línea decorativa en color dorado */
+}
+
+h2 {
+    text-align: center;
+    color: #f5cb5c; /* Dorado */
+    margin-bottom: 20px;
+}
+
+fieldset {
+    border: 1px solid #3a506b;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+legend {
+    color: #f5cb5c;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #3a506b;
+    border-radius: 4px;
+    background-color: #0b132b; /* Fondo oscuro para los inputs */
+    color: white;
+    box-sizing: border-box; /* Evita que los inputs se salgan del borde */
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #f5cb5c; /* Botón dorado */
+    color: #0b132b; /* Texto oscuro para contrastar */
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #e6b840; /* Un dorado un poco más oscuro al pasar el mouse */
+}

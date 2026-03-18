@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Perfil Astral</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="contenedor-formulario">
+
+        <div style="text-align: center; margin-bottom: 20px;">
+            <a href="horoscopo.html" style="color: #f5cb5c; text-decoration: none; font-weight: bold;">⬅️ Volver al Horóscopo</a>
+        </div>
+
+        <h2>Crea tu Perfil</h2>
+        
+        <form action="perfil.php" method="POST">
+            
+            <fieldset>
+                <legend>Datos Personales</legend>
+                
+                <label>Nombre(s):</label>
+                <input type="text" name="nombre" required>
+                
+                <label>Apellido Paterno:</label>
+                <input type="text" name="apellido_p" required>
+                
+                <label>Apellido Materno:</label>
+                <input type="text" name="apellido_m" required>
+                
+                <label>Género:</label>
+                <select name="genero" required>
+                    <option value="">Selecciona tu género...</option>
+                    <option value="mujer">Mujer (Tonos Cálidos)</option>
+                    <option value="hombre">Hombre (Tonos Fríos)</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Datos de la Cuenta</legend>
+                
+                <label>Nick (Usuario):</label>
+                <input type="text" name="nick" required>
+                
+                <label>Correo Electrónico:</label>
+                <input type="email" name="correo" required>
+                
+                <label>Contraseña:</label>
+                <input type="password" name="contrasena" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Tus Preferencias</legend>
+                <label>¿En qué páginas consultas tu horóscopo? (Puedes elegir varias):</label>
+                
+                <div style="margin-top: 10px;">
+                    <input type="checkbox" name="paginas[]" value="Univisión" style="width: auto;"> Univisión <br>
+                    <input type="checkbox" name="paginas[]" value="horoscopo.eu" style="width: auto;"> horoscopo.eu <br>
+                    <input type="checkbox" name="paginas[]" value="el horoscopodehoy.es" style="width: auto;"> el horoscopodehoy.es
+                </div>
+            </fieldset>
+
+            <button type="submit">Registrar mi perfil</button>
+
+        </form>
+    </div>
+
+</body>
+</html>

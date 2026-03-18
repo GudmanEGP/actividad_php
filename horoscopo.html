@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta tu Horóscopo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="contenedor-formulario">
+        
+        <div style="text-align: center; margin-bottom: 20px;">
+            <a href="registro.html" style="color: #f5cb5c; text-decoration: none; font-weight: bold;">Ir a Registro de Perfil ➡️</a>
+        </div>
+
+        <h2>Consulta tu Destino</h2>
+        
+        <form action="procesar_horoscopo.php" method="POST">
+            
+            <fieldset>
+                <legend>Tus Datos de Nacimiento</legend>
+                <label>Hora:</label>
+                <input type="time" name="hora_usuario" required>
+                
+                <label>Día:</label>
+                <input type="number" name="dia_usuario" min="1" max="31" required>
+                
+                <label>Mes:</label>
+                <input type="number" name="mes_usuario" min="1" max="12" required>
+                
+                <label>Año:</label>
+                <input type="number" name="anio_usuario" min="1900" max="2026" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Datos de tu Pareja (Opcional)</legend>
+                <label>Hora:</label>
+                <input type="time" name="hora_pareja">
+                
+                <label>Día:</label>
+                <input type="number" name="dia_pareja" min="1" max="31">
+                
+                <label>Mes:</label>
+                <input type="number" name="mes_pareja" min="1" max="12">
+                
+                <label>Año:</label>
+                <input type="number" name="anio_pareja" min="1900" max="2026">
+            </fieldset>
+
+            <fieldset>
+                <legend>Información Adicional</legend>
+                <label>Enfermedades que ha tenido en el año:</label>
+                <input type="text" name="enfermedades" placeholder="Ej. Gripe, ninguna...">
+
+                <label>Situación financiera:</label>
+                <select name="finanzas" required>
+                    <option value="buena">Buena</option>
+                    <option value="regular">Regular</option>
+                    <option value="mala">Mala</option>
+                </select>
+
+                <label>Situación laboral:</label>
+                <select name="laboral" required>
+                    <option value="desempleado">Desempleado</option>
+                    <option value="empleado">Empleado</option>
+                    <option value="empresario">Empresario</option>
+                </select>
+            </fieldset>
+
+            <button type="submit">Ver si somos almas gemelas</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
